@@ -1,0 +1,101 @@
+{
+  "experience": [
+    {
+      "position": "Kierownik zmiany / Menedżer",
+      "company": "DaGrasso",
+      "period": "Sierpień 2025 – obecnie",
+      "responsibilities": [
+        "Awans ze stanowiska kierowcy na stanowisko kierownika zmiany",
+        "Odpowiedzialność za pełne funkcjonowanie restauracji podczas zmiany",
+        "Koordynacja pracy zespołu 3–4 osób",
+        "Planowanie logistyczne i optymalizacja tras kurierów",
+        "Kompleksowa obsługa klienta (sala, telefon, zamówienia online)",
+        "Praca na wszystkich stanowiskach (obsługa sali, wydawanie zamówień, wsparcie kuchni, dostawy)",
+        "Tworzenie grafików i rozliczanie pracowników",
+        "Składanie zamówień i kontrola stanów magazynowych",
+        "Koordynacja oraz osobista realizacja zamówień firmowych i eventowych (60+ pizz)",
+        "Kontrola jakości i terminowa dostawa dużych zamówień"
+      ]
+    },
+    {
+      "position": "Kierowca",
+      "company": "DaGrasso",
+      "period": "Kwiecień 2025 – Sierpień 2025",
+      "responsibilities": [
+        "Dostawa pizzy na terenie Krakowa i okolic",
+        "Terminowa realizacja zamówień",
+        "Profesjonalna obsługa klienta"
+      ]
+    },
+    {
+      "position": "Kierowca",
+      "company": "Ninja Sushi",
+      "period": "Czerwiec 2023 – Marzec 2025",
+      "responsibilities": [
+        "Dostawa posiłków pod wskazany adres (Kraków i okolice)",
+        "Bezpieczny transport zamówień",
+        "Obsługa klienta"
+      ]
+    },
+    {
+      "position": "Kierowca",
+      "company": "Polska Flora",
+      "period": "Marzec 2023 – Czerwiec 2023",
+      "responsibilities": [
+        "Transport pracowników do miejsca pracy",
+        "Wsparcie zespołu przy wycince drzew",
+        "Rozładunek rozdrobnionego drewna po zakończeniu pracy"
+      ]
+    },
+    {
+      "position": "Kierownik myjni samochodowej",
+      "company": "Red Line",
+      "period": "Listopad 2022 – Marzec 2023",
+      "responsibilities": [
+        "Zarządzanie zespołem i organizacja pracy",
+        "Kompleksowe usługi detailingowe",
+        "Pranie tapicerki i czyszczenie wnętrz",
+        "Woskowanie carnaubą i woskami polimerowymi",
+        "Doradztwo klientom",
+        "Rozliczanie klientów i pracowników",
+        "Zakup środków chemicznych",
+        "Transport pojazdów do i od klientów"
+      ]
+    },
+    {
+      "position": "Mistrz renowacji drzwi",
+      "company": "RSR.by",
+      "period": "Styczeń 2019 – Wrzesień 2021",
+      "responsibilities": [
+        "Montaż drzwi drewnianych",
+        "Wymiana okuć i zawiasów",
+        "Uszczelnianie pęknięć i ubytków",
+        "Szlifowanie, malowanie i lakierowanie",
+        "Odnawianie mebli drewnianych"
+      ]
+    }
+  ],
+  "skills": {
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)",
+      "JSX",
+      "React.js",
+      "Next.js",
+      "Responsive Web Design",
+      "Figma pixel-perfect implementation"
+    ],
+    "backend": [
+      "Node.js (podstawy)",
+      "REST API integration",
+      "JSON data handling"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Version control workflows",
+      "Branch management"
+    ]
+  }
+}

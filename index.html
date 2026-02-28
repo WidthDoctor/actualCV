@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Interaktywne CV kandydata: doświadczenie zawodowe i umiejętności programistyczne." />
+    <title>CV | Profil zawodowy i programistyczny</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Przejdź do treści głównej</a>
+
+    <header class="hero" role="banner">
+        <div class="hero__actions" aria-label="Akcje CV">
+            <button id="btn-pdf" class="action-btn" data-action="pdf" type="button" aria-label="Pobierz CV jako PDF">📄
+                Pobierz
+                CV</button>
+            <button id="btn-ats" class="action-btn" data-action="ats" type="button" aria-label="Pobierz wersję ATS">🧾
+                ATS</button>
+        </div>
+        <div class="hero__content">
+            <p class="badge">Dostępne do pracy • Kraków</p>
+            <h1><span class="name-title">Anton Popov</span></h1>
+            <p class="hero__contact">Telefon: <a href="tel:+48500560146" aria-label="Zadzwoń pod numer 500 560 146">+48
+                    500 560 146</a></p>
+            <p class="hero__contact-links">
+                <a href="mailto:anton.popov.dev@gmail.com" aria-label="Napisz email">Email</a>
+                <a href="https://github.com/WidthDoctor" target="_blank" rel="noopener noreferrer"
+                    aria-label="Profil GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/anton-popov-703b85266/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Profil LinkedIn">LinkedIn</a>
+            </p>
+            <div class="hero__quick-actions" aria-label="Szybkie akcje CV">
+                <button class="action-btn action-btn--inline" data-action="pdf" type="button"
+                    aria-label="Pobierz CV jako PDF">📄 Pobierz PDF</button>
+                <button class="action-btn action-btn--inline" data-action="ats" type="button"
+                    aria-label="Pobierz wersję ATS">🧾 ATS TXT</button>
+            </div>
+            <p class="hero__subtitle">
+                Menedżer operacyjny z doświadczeniem w logistyce i obsłudze klienta oraz programista frontend (React /
+                Next.js).
+            </p>
+            <div class="hero__meta" aria-label="Języki i dyspozycyjność">
+                <span>Języki: Polski, Rosyjski, Angielski</span>
+                <span>Dyspozycyjność: zmiany, pełen etat</span>
+            </div>
+            <nav aria-label="Nawigacja główna" class="hero__nav">
+                <a href="#experience">Doświadczenie</a>
+                <a href="#skills">Umiejętności IT</a>
+            </nav>
+        </div>
+        <div class="hero__photo-wrap" aria-hidden="true">
+            <img class="hero__photo" src="photo_2026-02-27_23-58-54.jpg" alt="" loading="lazy" />
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section id="experience" aria-labelledby="experience-title" class="section">
+            <div class="section__head">
+                <h2 id="experience-title">Doświadczenie zawodowe</h2>
+                <p>Wybierz stanowisko, aby zobaczyć zakres obowiązków.</p>
+            </div>
+            <div id="experience-list" class="experience-list" role="list"></div>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title" class="section">
+            <div class="section__head">
+                <h2 id="skills-title">Umiejętności programistyczne</h2>
+                <p>Przełączaj kategorie, aby szybko ocenić kompetencje techniczne.</p>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Kategorie umiejętności"></div>
+            <div id="skills-panel" class="skills-panel" role="tabpanel" tabindex="0" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Kontakt: <a href="tel:+48500560146" aria-label="Zadzwoń pod numer 500 560 146">+48 500 560 146</a></p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
